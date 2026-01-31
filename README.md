@@ -19,11 +19,11 @@ The dataset was randomally generated through AI to include internship applicatio
 ## Dashboard Pages
 ### Executive Overview
 Provides a higher-level view of KPIs and a funnel view of the application process breaking down stages.
-![Executive Overview](executive_overview.png)
+<img src="Executive_Overview.png" width="700">
 
 ### Strategy Insights
 Highlights offer rates broken down by application source and company to identify higher performing strategies.
-![Strategy Insights](strategy_insights.png)
+<img src="Strategy_Insights.png" width="700">
 
 ## Key Insights
 - Applications through Handshake and Referrals deemed to result in higher offer rates compared to Company Website, LinkedIn, Career Fair, and Recruiter Outreach. 
@@ -31,10 +31,10 @@ Highlights offer rates broken down by application source and company to identify
 - Identified low yield company analysis where applications weren't converting to offer rates to save time. 
 
 ## Files Included
-- `Internship_Application_Analysis.pbix` - Power BI dashboard with the KPIs and funnel analysis utilizing the SQL queries
-- `SQL_Queries` - SQL queries used to compute application funnel metrics, conversion rates, response time, etc.
-- `internship_applications_clean.xlsx`- Cleaned version of dataset used for analysis
-- `Internship_Application.accdb` - Database to run SQL queries prior to visualization
-- `Executive_Overview.png` - Exported image of the Executive Overview dashboard page
-- `Strategy_Insights.png` - Exported image of the Strategy Insights dashboard page
-- `README.md` - Project overview, methodology and key insights
+- [`Internship_Application_Analysis.pbix`](Internship_Application_Analysis.pbix) - Power BI dashboard with the KPIs and application funnel analysis, built using SQL queries
+- [`SQL_Queries`](SQL_Queries) - SQL queries used to compute application funnel metrics, conversion rates, response time, etc.
+- [`internship_applications_clean.xlsx`](internship_applications_clean.xlsx) - Cleaned version of the dataset used for analysis and visualization
+- [`Internship_Application.accdb`](Internship_Application.accdb) - Microsoft Access database used to run SQL queries prior to visualization
+- [`Executive_Overview.png`](Executive_Overview.png) - Exported image of the Executive Overview dashboard page
+- [`Strategy_Insights.png`](Strategy_Insights.png) - Exported image of the Strategy Insights dashboard page
+- [`README.md`](README.md) - Project overview, methodology, and key insights
