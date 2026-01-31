@@ -31,7 +31,7 @@ Highlights offer rates broken down by application source and company to identify
 - Identified low yield company analysis where applications weren't converting to offer rates to save time. 
 
 ## Files Included
-- [`Internship_Application_Analytics.pbix`](Internship_Application_Analysis.pbix) - Power BI dashboard with the KPIs and application funnel analysis, built using SQL queries
+- [`Internship_Application_Analytics.pbix`](Internship_Application_Analytics.pbix) - Power BI dashboard with the KPIs and application funnel analysis, built using SQL queries
 - [`SQL_Queries`](SQL_Queries) - SQL queries used to compute application funnel metrics, conversion rates, response time, etc.
 - [`internship_applications_clean.xlsx`](internship_applications_clean.xlsx) - Cleaned version of the dataset used for analysis and visualization
 - [`Internship_Application.accdb`](Internship_Application.accdb) - Microsoft Access database used to run SQL queries prior to visualization
