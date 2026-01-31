@@ -19,11 +19,11 @@ The dataset was randomally generated through AI to include internship applicatio
 ## Dashboard Pages
 ### Executive Overview
 Provides a higher-level view of KPIs and a funnel view of the application process breaking down stages.
-![Executive Overview](images/executive_overview.png)
+![Executive Overview](executive_overview.png)
 
 ### Strategy Insights
 Highlights offer rates broken down by application source and company to identify higher performing strategies.
-![Strategy Insights](images/strategy_insights.png)
+![Strategy Insights](strategy_insights.png)
 
 ## Key Insights
 - Applications through Handshake and Referrals deemed to result in higher offer rates compared to Company Website, LinkedIn, Career Fair, and Recruiter Outreach. 
